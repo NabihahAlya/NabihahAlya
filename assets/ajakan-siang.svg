@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 108" width="900" height="108" role="img" aria-label="Open to internships &amp; collabs. Have an opening or a project idea? Let&#x27;s talk! Contact me">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}.mono{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace}
+@media (prefers-reduced-motion:no-preference){
+.tombol{animation:tombol 1.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.panah{animation:panah 1.8s ease-in-out infinite}
+.denyut{animation:denyut 2s ease-out infinite;transform-box:fill-box;transform-origin:center}
+.o1{animation:geser 9s linear infinite}
+.o2{animation:geser 6s linear infinite reverse}
+}
+@keyframes tombol{50%{transform:scale(1.05)}}
+@keyframes panah{50%{transform:translateX(6px)}}
+@keyframes denyut{from{opacity:.7}to{opacity:0;transform:scale(2.8)}}
+@keyframes geser{to{transform:translateX(120px)}}
+</style>
+<defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#BFE3F5"/><stop offset="1" stop-color="#FDF1DC"/></linearGradient>
+<clipPath id="k"><rect width="900" height="108" rx="14"/></clipPath></defs>
+<g clip-path="url(#k)"><rect width="900" height="108" fill="url(#g)"/>
+<path class="o1" d="M-240 94q30 -6 60 0t60 0q30 -6 60 0t60 0q30 -6 60 0t60 0q30 -6 60 0t60 0q30 -6 60 0t60 0q30 -6 60 0t60 0q30 -6 60 0t60 0q30 -6 60 0t60 0q30 -6 60 0t60 0q30 -6 60 0t60 0q30 -6 60 0t60 0q30 -6 60 0t60 0V108H-240Z" fill="#5FB3D4"/>
+<path class="o2" d="M-240 100q30 -6 60 0t60 0q30 -6 60 0t60 0q30 -6 60 0t60 0q30 -6 60 0t60 0q30 -6 60 0t60 0q30 -6 60 0t60 0q30 -6 60 0t60 0q30 -6 60 0t60 0q30 -6 60 0t60 0q30 -6 60 0t60 0q30 -6 60 0t60 0q30 -6 60 0t60 0V108H-240Z" fill="#22749F"/>
+<circle class="denyut" cx="46" cy="34" r="6" fill="#2FA374"/><circle cx="46" cy="34" r="6" fill="#2FA374"/>
+<text x="64" y="41" font-size="20" font-weight="700" fill="#12304A">Open to internships &amp; collabs</text>
+<text x="64" y="66" font-size="16" fill="#34546E">Have an opening or a project idea? Let&#x27;s talk!</text>
+<g class="tombol"><rect x="708" y="25" width="152" height="44" rx="8" fill="#C8402F"/>
+<text x="726" y="53" font-size="16" font-weight="700" fill="#fff">Contact me</text>
+<path class="panah" d="M822 47h18m-7-7l7 7l-7 7" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g></svg>

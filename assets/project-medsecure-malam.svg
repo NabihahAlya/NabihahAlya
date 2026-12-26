@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-5 0 450 196" width="450" height="196" role="img" aria-label="MedSecure: Mengunci foto rontgen pasien, dan ketahuan kalau fotonya diubah orang.">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}.mono{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace}
+.kilau{opacity:0}
+@media (prefers-reduced-motion:no-preference){
+.kilau{opacity:.28;animation:kilau 6s ease-in-out 0.5s infinite backwards}
+.denyut{animation:denyut 2s ease-out infinite;transform-box:fill-box;transform-origin:center}
+.panah{animation:panah 1.6s ease-in-out infinite}
+}
+@keyframes kilau{0%{transform:translateX(-120px)}35%,100%{transform:translateX(505px)}}
+@keyframes denyut{from{opacity:.7}to{opacity:0;transform:scale(2.6)}}
+@keyframes panah{50%{transform:translateX(5px)}}
+</style>
+<defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#0B1530"/><stop offset="1" stop-color="#27406B"/></linearGradient>
+<clipPath id="k"><rect width="445" height="188" rx="12"/></clipPath><clipPath id="p"><rect width="445" height="48"/></clipPath></defs>
+<g clip-path="url(#k)"><rect width="445" height="188" fill="url(#g)"/>
+<g clip-path="url(#p)"><rect width="445" height="48" fill="#F2C230"/><rect x="14" y="6" width="3" height="36" fill="#000" opacity=".08"/><rect x="32" y="6" width="3" height="36" fill="#000" opacity=".08"/><rect x="50" y="6" width="3" height="36" fill="#000" opacity=".08"/><rect x="68" y="6" width="3" height="36" fill="#000" opacity=".08"/><rect x="86" y="6" width="3" height="36" fill="#000" opacity=".08"/><rect x="104" y="6" width="3" height="36" fill="#000" opacity=".08"/><rect x="122" y="6" width="3" height="36" fill="#000" opacity=".08"/><rect x="140" y="6" width="3" height="36" fill="#000" opacity=".08"/><rect x="158" y="6" width="3" height="36" fill="#000" opacity=".08"/><rect x="176" y="6" width="3" height="36" fill="#000" opacity=".08"/><rect x="194" y="6" width="3" height="36" fill="#000" opacity=".08"/><rect x="212" y="6" width="3" height="36" fill="#000" opacity=".08"/><rect x="230" y="6" width="3" height="36" fill="#000" opacity=".08"/><rect x="248" y="6" width="3" height="36" fill="#000" opacity=".08"/><rect x="266" y="6" width="3" height="36" fill="#000" opacity=".08"/><rect x="284" y="6" width="3" height="36" fill="#000" opacity=".08"/><rect x="302" y="6" width="3" height="36" fill="#000" opacity=".08"/><rect x="320" y="6" width="3" height="36" fill="#000" opacity=".08"/><rect x="338" y="6" width="3" height="36" fill="#000" opacity=".08"/><rect x="356" y="6" width="3" height="36" fill="#000" opacity=".08"/><rect x="374" y="6" width="3" height="36" fill="#000" opacity=".08"/><rect x="392" y="6" width="3" height="36" fill="#000" opacity=".08"/><rect x="410" y="6" width="3" height="36" fill="#000" opacity=".08"/><rect x="428" y="6" width="3" height="36" fill="#000" opacity=".08"/>
+<path d="M0 2H445M0 46H445" stroke="#000" stroke-opacity=".25" stroke-width="4"/>
+<path class="kilau" d="M20 0H60L30 58H-10Z" fill="#fff"/></g>
+<text x="20" y="31" class="mono" font-size="18" font-weight="700" fill="#1B2333">MedSecure</text>
+<text x="20" y="76" font-size="16" fill="#F4F7FF">Mengunci foto rontgen pasien, dan ketahuan kalau</text><text x="20" y="99" font-size="16" fill="#F4F7FF">fotonya diubah orang.</text><rect x="20.0" y="116" width="65.6" height="25" rx="5" fill="#F4F7FF" opacity=".13"/><text x="52.8" y="133" font-size="14" text-anchor="middle" fill="#F4F7FF">Python</text><rect x="93.6" y="116" width="88.4" height="25" rx="5" fill="#F4F7FF" opacity=".13"/><text x="137.8" y="133" font-size="14" text-anchor="middle" fill="#F4F7FF">Streamlit</text>
+<circle class="denyut" cx="27" cy="165" r="5" fill="#2FA374"/><circle cx="27" cy="165" r="5" fill="#2FA374"/>
+<text x="42" y="170" font-size="14" fill="#B9C8E6">Dikerjakan hari ini</text>
+<path class="panah" d="M403 165h18m-7-7l7 7l-7 7" fill="none" stroke="#F4F7FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g></svg>
