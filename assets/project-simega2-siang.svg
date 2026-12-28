@@ -20,6 +20,6 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helveti
 <text x="20" y="31" class="mono" font-size="18" font-weight="700" fill="#FFFFFF">simega2</text>
 <text x="20" y="76" font-size="16" fill="#12304A">Mengelola karyawan, jadwal shift, dan gaji.</text><text x="20" y="99" font-size="16" fill="#12304A">Project tim.</text><rect x="20.0" y="116" width="42.8" height="25" rx="5" fill="#12304A" opacity=".13"/><text x="41.4" y="133" font-size="14" text-anchor="middle" fill="#12304A">Vue</text><rect x="70.8" y="116" width="73.2" height="25" rx="5" fill="#12304A" opacity=".13"/><text x="107.4" y="133" font-size="14" text-anchor="middle" fill="#12304A">Laravel</text>
 <circle class="denyut" cx="27" cy="165" r="5" fill="#2FA374"/><circle cx="27" cy="165" r="5" fill="#2FA374"/>
-<text x="42" y="170" font-size="14" fill="#34546E">Dikerjakan kemarin</text>
+<text x="42" y="170" font-size="14" fill="#34546E">Dikerjakan 2 hari lalu</text>
 <path class="panah" d="M403 165h18m-7-7l7 7l-7 7" fill="none" stroke="#12304A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 </g></svg>
