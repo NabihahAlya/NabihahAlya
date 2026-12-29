@@ -20,6 +20,6 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helveti
 <text x="20" y="31" class="mono" font-size="18" font-weight="700" fill="#1B2333">Learning-Analytics-Project</text>
 <text x="20" y="76" font-size="16" fill="#12304A">Memprediksi kelulusan mahasiswa, lalu mengecek</text><text x="20" y="99" font-size="16" fill="#12304A">apakah hasilnya adil.</text><rect x="20.0" y="116" width="65.6" height="25" rx="5" fill="#12304A" opacity=".13"/><text x="52.8" y="133" font-size="14" text-anchor="middle" fill="#12304A">Python</text><rect x="93.6" y="116" width="111.2" height="25" rx="5" fill="#12304A" opacity=".13"/><text x="149.2" y="133" font-size="14" text-anchor="middle" fill="#12304A">scikit-learn</text>
 <circle class="denyut" cx="27" cy="165" r="5" fill="#2FA374"/><circle cx="27" cy="165" r="5" fill="#2FA374"/>
-<text x="42" y="170" font-size="14" fill="#34546E">Dikerjakan 3 hari lalu</text>
+<text x="42" y="170" font-size="14" fill="#34546E">Dikerjakan 4 hari lalu</text>
 <path class="panah" d="M403 165h18m-7-7l7 7l-7 7" fill="none" stroke="#12304A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 </g></svg>
